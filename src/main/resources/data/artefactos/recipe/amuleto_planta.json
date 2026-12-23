@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "AAA",
+  "ACA",
+  "AAA"
+ ],
+ "key": {
+  "A": {
+   "item": "minecraft:emerald"
+  },
+  "C": {
+   "item": "minecraft:spore_blossom"
+  }
+ },
+ "result": {
+  "id": "artefactos:amuleto_planta",
+  "count": 1
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "AAA",
+  "ACA",
+  "AAA"
+ ],
+ "key": {
+  "A": {
+   "item": "minecraft:dirt"
+  },
+  "C": {
+   "item": "artefactos:yunque_reforzado"
+  }
+ },
+ "result": {
+  "id": "artefactos:amuleto_tierra",
+  "count": 1
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  " C ",
+  "M M",
+  " B "
+ ],
+ "key": {
+  "C": {
+   "item": "minecraft:chain"
+  },
+  "M": {
+   "item": "minecraft:glow_berries"
+  },
+  "B": {
+   "item": "minecraft:polished_blackstone"
+  }
+ },
+ "result": {
+  "id": "artefactos:amuleto_hada",
+  "count": 1
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "schemaVersion": 1,
+ "id": "artefactos",
+ "version": "${version}",
+ "name": "Artefactos Cobblemon",
+ "description": "Amuletos de tipo y efectos de gimnasio.",
+ "environment": "*",
+ "entrypoints": {
+  "main": [
+   "com.george.artefactos.ArtefactosMod"
+  ],
+  "client": [
+   "com.george.artefactos.ArtefactosCliente"
+  ]
+ },
+ "depends": {
+  "minecraft": "1.21.1",
+  "fabricloader": ">=0.16.0",
+  "fabric-api": "*",
+  "trinkets": ">=3.10.0",
+  "cobblemon": ">=1.7.1",
+  "fabric-language-kotlin": "*"
+ }
+}

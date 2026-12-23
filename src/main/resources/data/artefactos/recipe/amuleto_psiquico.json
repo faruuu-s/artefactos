@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "AAA",
+  "ACA",
+  "AAA"
+ ],
+ "key": {
+  "A": {
+   "item": "minecraft:ender_pearl"
+  },
+  "C": {
+   "item": "minecraft:ender_eye"
+  }
+ },
+ "result": {
+  "id": "artefactos:amuleto_psiquico",
+  "count": 1
+ }
+}

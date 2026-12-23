@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "AAA",
+  "ACA",
+  "AAA"
+ ],
+ "key": {
+  "A": {
+   "item": "minecraft:lava_bucket"
+  },
+  "C": {
+   "item": "minecraft:magma_block"
+  }
+ },
+ "result": {
+  "id": "artefactos:cubo_igneo",
+  "count": 1
+ }
+}

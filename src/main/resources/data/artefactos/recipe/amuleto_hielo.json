@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  " C ",
+  "M M",
+  " B "
+ ],
+ "key": {
+  "C": {
+   "item": "minecraft:chain"
+  },
+  "M": {
+   "item": "minecraft:packed_ice"
+  },
+  "B": {
+   "item": "minecraft:polished_blackstone"
+  }
+ },
+ "result": {
+  "id": "artefactos:amuleto_hielo",
+  "count": 1
+ }
+}

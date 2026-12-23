@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  " C ",
+  "M M",
+  " B "
+ ],
+ "key": {
+  "C": {
+   "item": "minecraft:chain"
+  },
+  "M": {
+   "item": "minecraft:string"
+  },
+  "B": {
+   "item": "minecraft:polished_blackstone"
+  }
+ },
+ "result": {
+  "id": "artefactos:amuleto_bicho",
+  "count": 1
+ }
+}

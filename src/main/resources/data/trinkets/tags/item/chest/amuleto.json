@@ -1,0 +1,23 @@
+{
+ "replace": false,
+ "values": [
+  "artefactos:amuleto_normal",
+  "artefactos:amuleto_calor",
+  "artefactos:amuleto_agua",
+  "artefactos:amuleto_planta",
+  "artefactos:amuleto_electrico",
+  "artefactos:amuleto_hielo",
+  "artefactos:amuleto_lucha",
+  "artefactos:amuleto_veneno",
+  "artefactos:amuleto_tierra",
+  "artefactos:amuleto_volador",
+  "artefactos:amuleto_psiquico",
+  "artefactos:amuleto_bicho",
+  "artefactos:amuleto_roca",
+  "artefactos:amuleto_fantasma",
+  "artefactos:amuleto_dragon",
+  "artefactos:amuleto_siniestro",
+  "artefactos:amuleto_acero",
+  "artefactos:amuleto_hada"
+ ]
+}

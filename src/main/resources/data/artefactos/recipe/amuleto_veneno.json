@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "AAA",
+  "ACA",
+  "AAA"
+ ],
+ "key": {
+  "A": {
+   "item": "minecraft:fermented_spider_eye"
+  },
+  "C": {
+   "item": "minecraft:pufferfish"
+  }
+ },
+ "result": {
+  "id": "artefactos:amuleto_veneno",
+  "count": 1
+ }
+}

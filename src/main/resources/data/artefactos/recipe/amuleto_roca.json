@@ -1,0 +1,26 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "AAA",
+  "ACA",
+  "AAA"
+ ],
+ "key": {
+  "A": [
+   {
+    "item": "minecraft:cobblestone"
+   },
+   {
+    "item": "minecraft:stone"
+   }
+  ],
+  "C": {
+   "item": "minecraft:redstone_block"
+  }
+ },
+ "result": {
+  "id": "artefactos:amuleto_roca",
+  "count": 1
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "AAA",
+  "ACA",
+  "AAA"
+ ],
+ "key": {
+  "A": {
+   "item": "minecraft:iron_ingot"
+  },
+  "C": {
+   "item": "minecraft:heart_of_the_sea"
+  }
+ },
+ "result": {
+  "id": "artefactos:amuleto_agua",
+  "count": 1
+ }
+}
