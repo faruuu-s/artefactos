@@ -46,7 +46,7 @@ public final class Efectos {
     private static void aplicar(ServerPlayer j, Efecto e, int t) {
         switch (e) {
             case CAUSTHROS -> {
-                if (t == 0) estadoEquipo(j, Statuses.INSTANCE.getBURN(), "fire", null);
+                if (t == 0) estadoEquipo(j, Statuses.BURN, "fire", null);
                 if (t % 40 == 0) {
                     j.igniteForTicks(30);
                     danar(j, 1f);
@@ -54,7 +54,7 @@ public final class Efectos {
                 particulas(j, ParticleTypes.FLAME, t, 4);
             }
             case IGNIVAR -> {
-                if (t == 0) estadoEquipo(j, Statuses.INSTANCE.getBURN(), "fire", null);
+                if (t == 0) estadoEquipo(j, Statuses.BURN, "fire", null);
                 if (t % 20 == 0) {
                     j.igniteForTicks(30);
                     danar(j, 3f);
@@ -62,17 +62,17 @@ public final class Efectos {
                 particulas(j, ParticleTypes.LAVA, t, 4);
             }
             case MIASMA_HIDROLICO -> {
-                if (t == 0) estadoEquipo(j, Statuses.INSTANCE.getPOISON(), "poison", "steel");
+                if (t == 0) estadoEquipo(j, Statuses.POISON, "poison", "steel");
                 if (t % 50 == 0) danar(j, 1f);
                 particulas(j, ParticleTypes.SNEEZE, t, 5);
             }
             case NEKROSIL -> {
-                if (t == 0) estadoEquipo(j, Statuses.INSTANCE.getPOISON_BADLY(), "poison", "steel");
+                if (t == 0) estadoEquipo(j, Statuses.POISON_BADLY, "poison", "steel");
                 if (t % 30 == 0) danar(j, 2.5f);
                 particulas(j, ParticleTypes.WITCH, t, 4);
             }
             case THANATOSIS -> {
-                if (t == 0) estadoEquipo(j, Statuses.INSTANCE.getPARALYSIS(), "electric", null);
+                if (t == 0) estadoEquipo(j, Statuses.PARALYSIS, "electric", null);
                 // Cada 2 segundos pega mas fuerte: 1, 2, 3... hasta 6
                 if (t % 40 == 0) danar(j, Math.min(6, 1 + t / 40));
                 particulas(j, ParticleTypes.ELECTRIC_SPARK, t, 3);
